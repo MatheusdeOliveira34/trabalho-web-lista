@@ -31,7 +31,11 @@
     const span = document.createElement('span');
     span.textContent = tarefa.texto;
     span.style.cursor = 'pointer';
-    if (tarefa.concluida) span.classList.add('concluida');
+    if (tarefa.concluida) {
+      span.classList.add('concluida');
+    } else {
+      span.classList.add('aberta');
+    }
 
     span.onclick = () => {
       tarefas[indice].concluida = !tarefas[indice].concluida;

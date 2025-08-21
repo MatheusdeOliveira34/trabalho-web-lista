@@ -1,7 +1,15 @@
     .concluida {
       text-decoration: line-through;
       color: gray;
+      background-color: red;
     }
+
+    .aberta {
+      text-decoration: line-through;
+      color: gray;
+      background-color: green;
+    }
+    
     .filtros .btn.active {
       font-weight: bold;
     }
